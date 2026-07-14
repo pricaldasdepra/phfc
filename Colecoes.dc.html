@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Besley:ital,wght@0,400;0,500;0,600;1,400&family=Albert+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    body { margin: 0; background: #FBF8F2; }
+  </style>
+</helmet>
+<dc-import name="Header" active="produtos" hint-size="100%,80px"></dc-import>
+
+<main style="font-family:'Albert Sans',sans-serif;background:#FBF8F2;">
+
+  <section style="max-width:820px;margin:0 auto;padding:96px 48px 72px;text-align:center;">
+    <div style="font-size:12px;letter-spacing:0.14em;text-transform:uppercase;color:#B85C38;margin-bottom:18px;">Portfólio</div>
+    <h1 style="font-family:'Besley',serif;font-weight:500;font-size:42px;line-height:1.15;color:#1B1512;margin:0 0 20px;">Coleções que contam histórias</h1>
+    <p style="font-family:'Besley',serif;font-style:italic;font-size:18px;color:#5A4534;margin:0 0 24px;">Mobiliário e objetos autorais, pensados para ambientes que valorizam identidade e originalidade</p>
+    <p style="font-size:15px;line-height:1.75;color:#3A322C;margin:0;">Explore as duas frentes do estúdio, o mobiliário, que reúne as peças mais reconhecidas da marca, e os objetos, que complementam ambientes com o mesmo cuidado escultórico.</p>
+  </section>
+
+  <section style="max-width:1280px;margin:0 auto;padding:0 48px 120px;display:grid;grid-template-columns:1fr 1fr;gap:24px;">
+    <a href="Mobiliario.dc.html" style="position:relative;display:block;aspect-ratio:4/5;background:repeating-linear-gradient(135deg,#E2D8C6,#E2D8C6 16px,#D8CBB4 16px,#D8CBB4 32px);text-decoration:none;">
+      <span style="position:absolute;top:24px;left:24px;font-family:monospace;font-size:11px;color:#8A7A64;">foto — mobiliário</span>
+      <div style="position:absolute;bottom:0;left:0;right:0;padding:32px;background:linear-gradient(to top,rgba(27,21,18,0.55),transparent);">
+        <span style="font-family:'Besley',serif;font-size:30px;color:#F4EEE3;">Mobiliário</span>
+      </div>
+    </a>
+    <a href="Objetos.dc.html" style="position:relative;display:block;aspect-ratio:4/5;background:repeating-linear-gradient(135deg,#DED4C2,#DED4C2 16px,#D2C6AE 16px,#D2C6AE 32px);text-decoration:none;">
+      <span style="position:absolute;top:24px;left:24px;font-family:monospace;font-size:11px;color:#8A7A64;">foto — objetos</span>
+      <div style="position:absolute;bottom:0;left:0;right:0;padding:32px;background:linear-gradient(to top,rgba(27,21,18,0.55),transparent);">
+        <span style="font-family:'Besley',serif;font-size:30px;color:#F4EEE3;">Objetos</span>
+      </div>
+    </a>
+  </section>
+
+</main>
+<dc-import name="Footer" hint-size="100%,320px"></dc-import>
+
+</x-dc>
+</body>
+</html>

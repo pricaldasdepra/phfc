@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<a href="{{ href }}" style="display:block;text-decoration:none;color:inherit;">
+  <div style="width:100%;aspect-ratio:1/1;background:repeating-linear-gradient(135deg,#E7DFD1,#E7DFD1 12px,#DED4C2 12px,#DED4C2 24px);display:flex;align-items:center;justify-content:center;overflow:hidden;">
+    <span style="font-family:'Albert Sans',monospace;font-size:11px;letter-spacing:0.05em;color:#8A7A64;text-align:center;padding:0 16px;">{{ imageLabel }}</span>
+  </div>
+  <div style="margin-top:16px;display:flex;align-items:baseline;justify-content:space-between;">
+    <span style="font-family:'Besley',serif;font-size:19px;color:#1B1512;">{{ productName }}</span>
+    <span style="font-size:11px;letter-spacing:0.1em;text-transform:uppercase;color:#B85C38;white-space:nowrap;margin-left:12px;">Ver peça</span>
+  </div>
+</a>
+
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;$preview&quot;:{&quot;width&quot;:320,&quot;height&quot;:380}}"></script>
+</body>
+</html>

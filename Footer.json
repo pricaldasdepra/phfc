@@ -1,0 +1,434 @@
+{
+  "content": [
+    {
+      "id": "40ed0149",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "flex_direction": "column",
+        "background_background": "classic",
+        "background_color": "#1B1512",
+        "padding": {
+          "unit": "px",
+          "top": "72",
+          "right": "48",
+          "bottom": "40",
+          "left": "48",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "ef8bf8df",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+            "flex_direction": "row",
+            "flex_wrap": "wrap",
+            "flex_gap": {
+              "unit": "px",
+              "size": 48,
+              "column": "",
+              "row": ""
+            },
+            "flex_align_items": "center",
+            "flex_justify_content": "space-between"
+          },
+          "elements": [
+            {
+              "id": "0db9f67a",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 16,
+                  "column": "",
+                  "row": ""
+                }
+              },
+              "elements": [
+                {
+                  "id": "370df490",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "settings": {
+                    "image": {
+                      "url": "./assets/logo.png"
+                    },
+                    "image_size": "medium",
+                    "width": {
+                      "unit": "px",
+                      "size": 120
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "85b3de5c",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "Philippe Fonseca Studio. Design autoral brasileiro",
+                    "align": "left",
+                    "text_color": "#E7DFD1",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Besley",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 16
+                    },
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.5
+                    }
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "b1ad01e1",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 8,
+                  "column": "",
+                  "row": ""
+                }
+              },
+              "elements": [
+                {
+                  "id": "eb56d338",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Contato",
+                    "header_size": "div",
+                    "align": "left",
+                    "title_color": "#B08A6E",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Albert Sans",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 12
+                    },
+                    "typography_font_weight": "500",
+                    "typography_letter_spacing": {
+                      "unit": "px",
+                      "size": 1.5
+                    },
+                    "typography_text_transform": "uppercase"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "4dd02fe0",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "settings": {
+                    "text": "WhatsApp (21) 96966-6233",
+                    "link": {
+                      "url": "https://wa.me/5521969666233"
+                    },
+                    "align": "left",
+                    "background_color": "transparent",
+                    "button_text_color": "#E7DFD1",
+                    "border_border": "none",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Albert Sans",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 13
+                    },
+                    "typography_font_weight": "500",
+                    "typography_letter_spacing": {
+                      "unit": "px",
+                      "size": 1
+                    },
+                    "typography_text_transform": "uppercase"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "fa9ed5b0",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "settings": {
+                    "text": "info@philipefonseca.com",
+                    "link": {
+                      "url": "mailto:info@philipefonseca.com"
+                    },
+                    "align": "left",
+                    "background_color": "transparent",
+                    "button_text_color": "#E7DFD1",
+                    "border_border": "none",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Albert Sans",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 13
+                    },
+                    "typography_font_weight": "500",
+                    "typography_letter_spacing": {
+                      "unit": "px",
+                      "size": 1
+                    },
+                    "typography_text_transform": "uppercase"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "9b0a0221",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "settings": {
+                    "text": "@philipefonseca_",
+                    "link": {
+                      "url": "https://instagram.com/philipefonseca_"
+                    },
+                    "align": "left",
+                    "background_color": "transparent",
+                    "button_text_color": "#E7DFD1",
+                    "border_border": "none",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Albert Sans",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 13
+                    },
+                    "typography_font_weight": "500",
+                    "typography_letter_spacing": {
+                      "unit": "px",
+                      "size": 1
+                    },
+                    "typography_text_transform": "uppercase"
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "5ec89e39",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 8,
+                  "column": "",
+                  "row": ""
+                }
+              },
+              "elements": [
+                {
+                  "id": "18fe4e04",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Estúdio",
+                    "header_size": "div",
+                    "align": "left",
+                    "title_color": "#B08A6E",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Albert Sans",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 12
+                    },
+                    "typography_font_weight": "500",
+                    "typography_letter_spacing": {
+                      "unit": "px",
+                      "size": 1.5
+                    },
+                    "typography_text_transform": "uppercase"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "29c8ee97",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "settings": {
+                    "text": "Sobre o estúdio",
+                    "link": {
+                      "url": "Sobre.html"
+                    },
+                    "align": "left",
+                    "background_color": "transparent",
+                    "button_text_color": "#E7DFD1",
+                    "border_border": "none",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Albert Sans",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 13
+                    },
+                    "typography_font_weight": "500",
+                    "typography_letter_spacing": {
+                      "unit": "px",
+                      "size": 1
+                    },
+                    "typography_text_transform": "uppercase"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "c6631e2b",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "settings": {
+                    "text": "Processo criativo",
+                    "link": {
+                      "url": "Processo.html"
+                    },
+                    "align": "left",
+                    "background_color": "transparent",
+                    "button_text_color": "#E7DFD1",
+                    "border_border": "none",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Albert Sans",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 13
+                    },
+                    "typography_font_weight": "500",
+                    "typography_letter_spacing": {
+                      "unit": "px",
+                      "size": 1
+                    },
+                    "typography_text_transform": "uppercase"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "d1dcd199",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "settings": {
+                    "text": "Arquitetos e especificadores",
+                    "link": {
+                      "url": "Arquitetos.html"
+                    },
+                    "align": "left",
+                    "background_color": "transparent",
+                    "button_text_color": "#E7DFD1",
+                    "border_border": "none",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Albert Sans",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 13
+                    },
+                    "typography_font_weight": "500",
+                    "typography_letter_spacing": {
+                      "unit": "px",
+                      "size": 1
+                    },
+                    "typography_text_transform": "uppercase"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "bdd6ef63",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "settings": {
+                    "text": "Perguntas frequentes",
+                    "link": {
+                      "url": "FAQ.html"
+                    },
+                    "align": "left",
+                    "background_color": "transparent",
+                    "button_text_color": "#E7DFD1",
+                    "border_border": "none",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Albert Sans",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 13
+                    },
+                    "typography_font_weight": "500",
+                    "typography_letter_spacing": {
+                      "unit": "px",
+                      "size": 1
+                    },
+                    "typography_text_transform": "uppercase"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "bf836567",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "settings": {
+                    "text": "Política de compra",
+                    "link": {
+                      "url": "PoliticaDeCompra.html"
+                    },
+                    "align": "left",
+                    "background_color": "transparent",
+                    "button_text_color": "#E7DFD1",
+                    "border_border": "none",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Albert Sans",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 13
+                    },
+                    "typography_font_weight": "500",
+                    "typography_letter_spacing": {
+                      "unit": "px",
+                      "size": 1
+                    },
+                    "typography_text_transform": "uppercase"
+                  },
+                  "elements": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "75695635",
+          "elType": "widget",
+          "widgetType": "divider",
+          "settings": {
+            "color": "#3A322C"
+          },
+          "elements": []
+        },
+        {
+          "id": "a3587daa",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "settings": {
+            "editor": "Peças produzidas sob encomenda. Prazos de produção e envio informados no ato da compra ou consulta",
+            "align": "left",
+            "text_color": "#9A8C7A",
+            "typography_typography": "custom",
+            "typography_font_family": "Albert Sans",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 12
+            },
+            "typography_line_height": {
+              "unit": "em",
+              "size": 1.6
+            }
+          },
+          "elements": []
+        }
+      ]
+    }
+  ],
+  "page_settings": [],
+  "version": "0.4",
+  "title": "Footer - Philippe Fonseca Studio",
+  "type": "footer"
+}

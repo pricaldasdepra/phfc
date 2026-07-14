@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Besley:ital,wght@0,400;0,500;0,600;1,400&family=Albert+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    body { margin: 0; background: #FBF8F2; }
+  </style>
+</helmet>
+<dc-import name="Header" active="loja" hint-size="100%,80px"></dc-import>
+
+<main style="font-family:'Albert Sans',sans-serif;background:#FBF8F2;">
+
+  <section style="max-width:820px;margin:0 auto;padding:96px 48px 24px;text-align:center;">
+    <div style="font-size:12px;letter-spacing:0.14em;text-transform:uppercase;color:#B85C38;margin-bottom:18px;">Loja</div>
+    <h1 style="font-family:'Besley',serif;font-weight:500;font-size:42px;line-height:1.15;color:#1B1512;margin:0 0 20px;">Adquira peças autorais do Philippe Fonseca Studio</h1>
+    <p style="font-family:'Besley',serif;font-style:italic;font-size:18px;color:#5A4534;margin:0 0 24px;">Compre diretamente pelo site e receba acompanhamento em todas as etapas, da produção até a entrega</p>
+    <p style="font-size:15px;line-height:1.75;color:#3A322C;margin:0 0 12px;">Cada peça é produzida seguindo o padrão artesanal da marca. Após a compra, você recebe acompanhamento do estúdio até o produto chegar até você, em qualquer região do Brasil.</p>
+    <p style="font-size:12px;letter-spacing:0.05em;color:#8A7A64;margin:36px 0 0;">Envio para todo o Brasil. Acompanhamento personalizado durante todo o processo</p>
+  </section>
+
+  <section style="max-width:1280px;margin:0 auto;padding:72px 48px 120px;display:grid;grid-template-columns:repeat(3,1fr);gap:48px 40px;">
+    <dc-import name="ProductCard" image-label="foto do produto — Poltrona Gorila" product-name="Poltrona Gorila" href="PoltronaGorila.dc.html" hint-size="100%,340px"></dc-import>
+    <dc-import name="ProductCard" image-label="foto do produto — Puff Gorila" product-name="Puff Gorila" href="PuffGorila.dc.html" hint-size="100%,340px"></dc-import>
+    <dc-import name="ProductCard" image-label="foto do produto — Banco Fío" product-name="Banco Fío" href="BancoFio.dc.html" hint-size="100%,340px"></dc-import>
+    <dc-import name="ProductCard" image-label="foto do produto — Puff Besouro" product-name="Puff Besouro" href="PuffBesouro.dc.html" hint-size="100%,340px"></dc-import>
+    <dc-import name="ProductCard" image-label="foto do produto — Cadeira Black" product-name="Cadeira Black" href="CadeiraBlack.dc.html" hint-size="100%,340px"></dc-import>
+    <dc-import name="ProductCard" image-label="foto do produto — Cadeira Pente" product-name="Cadeira Pente" href="CadeiraPente.dc.html" hint-size="100%,340px"></dc-import>
+    <dc-import name="ProductCard" image-label="foto do produto — Mesas Carga" product-name="Mesas Carga" href="MesasCarga.dc.html" hint-size="100%,340px"></dc-import>
+    <dc-import name="ProductCard" image-label="foto do produto — Centro de Mesa Zenir" product-name="Centro de Mesa Zenir" href="CentroMesaZenir.dc.html" hint-size="100%,340px"></dc-import>
+    <dc-import name="ProductCard" image-label="foto do produto — As Baianas" product-name="As Baianas" href="AsBaianas.dc.html" hint-size="100%,340px"></dc-import>
+  </section>
+
+</main>
+<dc-import name="Footer" hint-size="100%,320px"></dc-import>
+
+</x-dc>
+</body>
+</html>

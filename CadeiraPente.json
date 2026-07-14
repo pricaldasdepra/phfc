@@ -1,0 +1,1101 @@
+{
+  "content": [
+    {
+      "id": "1538bc01",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "flex_direction": "row",
+        "flex_justify_content": "space-between",
+        "flex_align_items": "center",
+        "flex_wrap": "wrap",
+        "background_background": "classic",
+        "background_color": "#F4EEE3",
+        "padding": {
+          "unit": "px",
+          "top": "22",
+          "right": "48",
+          "bottom": "22",
+          "left": "48",
+          "isLinked": false
+        },
+        "border_border": "solid",
+        "border_width": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "1",
+          "left": "0",
+          "isLinked": false
+        },
+        "border_color": "#DDD6C9"
+      },
+      "elements": [
+        {
+          "id": "a6901e61",
+          "elType": "widget",
+          "widgetType": "image",
+          "settings": {
+            "image": {
+              "url": "./assets/logo.png"
+            },
+            "image_size": "medium",
+            "width": {
+              "unit": "px",
+              "size": 140
+            },
+            "link_to": "custom",
+            "link": {
+              "url": "Home.html"
+            }
+          },
+          "elements": []
+        },
+        {
+          "id": "48514d8a",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+            "flex_direction": "row",
+            "flex_wrap": "wrap",
+            "flex_gap": {
+              "unit": "px",
+              "size": 28,
+              "column": "",
+              "row": ""
+            },
+            "flex_align_items": "center",
+            "flex_justify_content": "flex-end"
+          },
+          "elements": [
+            {
+              "id": "1f0ef798",
+              "elType": "widget",
+              "widgetType": "button",
+              "settings": {
+                "text": "Home",
+                "link": {
+                  "url": "Home.html"
+                },
+                "align": "left",
+                "background_color": "transparent",
+                "button_text_color": "#1B1512",
+                "border_border": "none",
+                "typography_typography": "custom",
+                "typography_font_family": "Albert Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 13
+                },
+                "typography_font_weight": "500",
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": 1
+                },
+                "typography_text_transform": "uppercase"
+              },
+              "elements": []
+            },
+            {
+              "id": "efe914ed",
+              "elType": "widget",
+              "widgetType": "button",
+              "settings": {
+                "text": "Sobre",
+                "link": {
+                  "url": "Sobre.html"
+                },
+                "align": "left",
+                "background_color": "transparent",
+                "button_text_color": "#1B1512",
+                "border_border": "none",
+                "typography_typography": "custom",
+                "typography_font_family": "Albert Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 13
+                },
+                "typography_font_weight": "500",
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": 1
+                },
+                "typography_text_transform": "uppercase"
+              },
+              "elements": []
+            },
+            {
+              "id": "2e163106",
+              "elType": "widget",
+              "widgetType": "button",
+              "settings": {
+                "text": "Produtos",
+                "link": {
+                  "url": "Colecoes.html"
+                },
+                "align": "left",
+                "background_color": "transparent",
+                "button_text_color": "#1B1512",
+                "border_border": "none",
+                "typography_typography": "custom",
+                "typography_font_family": "Albert Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 13
+                },
+                "typography_font_weight": "500",
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": 1
+                },
+                "typography_text_transform": "uppercase"
+              },
+              "elements": []
+            },
+            {
+              "id": "9a5f2607",
+              "elType": "widget",
+              "widgetType": "button",
+              "settings": {
+                "text": "Loja",
+                "link": {
+                  "url": "Loja.html"
+                },
+                "align": "left",
+                "background_color": "transparent",
+                "button_text_color": "#1B1512",
+                "border_border": "none",
+                "typography_typography": "custom",
+                "typography_font_family": "Albert Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 13
+                },
+                "typography_font_weight": "500",
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": 1
+                },
+                "typography_text_transform": "uppercase"
+              },
+              "elements": []
+            },
+            {
+              "id": "c185beab",
+              "elType": "widget",
+              "widgetType": "button",
+              "settings": {
+                "text": "Mídias",
+                "link": {
+                  "url": "Midias.html"
+                },
+                "align": "left",
+                "background_color": "transparent",
+                "button_text_color": "#1B1512",
+                "border_border": "none",
+                "typography_typography": "custom",
+                "typography_font_family": "Albert Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 13
+                },
+                "typography_font_weight": "500",
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": 1
+                },
+                "typography_text_transform": "uppercase"
+              },
+              "elements": []
+            },
+            {
+              "id": "2facdbef",
+              "elType": "widget",
+              "widgetType": "button",
+              "settings": {
+                "text": "Contato",
+                "link": {
+                  "url": "Contato.html"
+                },
+                "align": "left",
+                "background_color": "transparent",
+                "button_text_color": "#B85C38",
+                "border_border": "none",
+                "typography_typography": "custom",
+                "typography_font_family": "Albert Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 13
+                },
+                "typography_font_weight": "500",
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": 1
+                },
+                "typography_text_transform": "uppercase"
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c35a35c0",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "flex_direction": "column",
+        "content_width": "boxed",
+        "padding": {
+          "unit": "px",
+          "top": "64",
+          "right": "48",
+          "bottom": "64",
+          "left": "48",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "6d5d055c",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+            "flex_direction": "row",
+            "flex_wrap": "wrap",
+            "flex_gap": {
+              "unit": "px",
+              "size": 48,
+              "column": "",
+              "row": ""
+            },
+            "flex_align_items": "flex-start"
+          },
+          "elements": [
+            {
+              "id": "d7cb0186",
+              "elType": "container",
+              "isInner": false,
+              "settings": {
+                "flex_direction": "column",
+                "content_width": "full",
+                "background_background": "classic",
+                "background_color": "#E2D8C6",
+                "min_height": {
+                  "unit": "px",
+                  "size": 520
+                },
+                "flex_justify_content": "center",
+                "flex_align_items": "center",
+                "padding": {
+                  "unit": "px",
+                  "top": "24",
+                  "right": "24",
+                  "bottom": "24",
+                  "left": "24",
+                  "isLinked": false
+                }
+              },
+              "elements": [
+                {
+                  "id": "9b6cb063",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "galeria de fotos — Cadeira Pente",
+                    "align": "center",
+                    "text_color": "#8A7A64",
+                    "typography_typography": "custom",
+                    "typography_font_family": "monospace",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 12
+                    },
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.5
+                    }
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "ca522f46",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 16,
+                  "column": "",
+                  "row": ""
+                }
+              },
+              "elements": [
+                {
+                  "id": "13cba531",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Mobiliário",
+                    "header_size": "div",
+                    "align": "left",
+                    "title_color": "#B85C38",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Albert Sans",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 12
+                    },
+                    "typography_font_weight": "500",
+                    "typography_letter_spacing": {
+                      "unit": "px",
+                      "size": 1.5
+                    },
+                    "typography_text_transform": "uppercase"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "f2e942d2",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Cadeira Pente",
+                    "header_size": "h1",
+                    "align": "left",
+                    "title_color": "#1B1512",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Besley",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 40
+                    },
+                    "typography_font_weight": "500",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.15
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "1d413654",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "A força dos cabelos crespos como inspiração de design",
+                    "align": "left",
+                    "text_color": "#5A4534",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Albert Sans",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 18
+                    },
+                    "typography_font_style": "italic",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.7
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "2ba82604",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "A Cadeira Pente nasce da fusão entre design e funcionalidade, inspirada no icônico pente garfo, ferramenta usada para dar volume e formato ao black power. A peça traduz em forma e material a riqueza da estética afro-brasileira, reforçando o compromisso do estúdio com a valorização da cultura e da autenticidade em cada detalhe.",
+                    "align": "left",
+                    "text_color": "#3A322C",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Albert Sans",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 15
+                    },
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.7
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "ee2fe5c2",
+                  "elType": "widget",
+                  "widgetType": "divider",
+                  "settings": {
+                    "color": "#DDD6C9"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "3b632a07",
+                  "elType": "container",
+                  "isInner": false,
+                  "settings": {
+                    "flex_direction": "row",
+                    "flex_wrap": "nowrap",
+                    "flex_gap": {
+                      "unit": "px",
+                      "size": 24,
+                      "column": "",
+                      "row": ""
+                    },
+                    "flex_align_items": "flex-start"
+                  },
+                  "elements": [
+                    {
+                      "id": "5807b634",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "Materiais",
+                        "align": "left",
+                        "text_color": "#8A7A64",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Albert Sans",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 11
+                        },
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.7
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "8715c145",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "Madeira maciça de jequitibá rosa, com acabamento natural e travamento em latão.",
+                        "align": "left",
+                        "text_color": "#3A322C",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Albert Sans",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 14
+                        },
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.7
+                        }
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "09189023",
+                  "elType": "container",
+                  "isInner": false,
+                  "settings": {
+                    "flex_direction": "row",
+                    "flex_wrap": "nowrap",
+                    "flex_gap": {
+                      "unit": "px",
+                      "size": 24,
+                      "column": "",
+                      "row": ""
+                    },
+                    "flex_align_items": "flex-start"
+                  },
+                  "elements": [
+                    {
+                      "id": "8439e59f",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "Dimensões",
+                        "align": "left",
+                        "text_color": "#8A7A64",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Albert Sans",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 11
+                        },
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.7
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "9b8e396b",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "60 cm largura, 90 cm comprimento, 90 cm altura, peso 10 kg",
+                        "align": "left",
+                        "text_color": "#3A322C",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Albert Sans",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 14
+                        },
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.7
+                        }
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "d49c1a6a",
+                  "elType": "container",
+                  "isInner": false,
+                  "settings": {
+                    "flex_direction": "row",
+                    "flex_wrap": "wrap",
+                    "flex_gap": {
+                      "unit": "px",
+                      "size": 14,
+                      "column": "",
+                      "row": ""
+                    },
+                    "flex_align_items": "center"
+                  },
+                  "elements": [
+                    {
+                      "id": "a8fbb833",
+                      "elType": "widget",
+                      "widgetType": "button",
+                      "settings": {
+                        "text": "Comprar agora",
+                        "link": {
+                          "url": "#"
+                        },
+                        "align": "left",
+                        "background_color": "#1B1512",
+                        "button_text_color": "#F4EEE3",
+                        "border_radius": {
+                          "unit": "px",
+                          "size": 0
+                        },
+                        "typography_typography": "custom",
+                        "typography_font_family": "Albert Sans",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 12
+                        },
+                        "typography_font_weight": "500",
+                        "typography_letter_spacing": {
+                          "unit": "px",
+                          "size": 1.2
+                        },
+                        "typography_text_transform": "uppercase"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "3ac86d00",
+                      "elType": "widget",
+                      "widgetType": "button",
+                      "settings": {
+                        "text": "Solicitar mais informações",
+                        "link": {
+                          "url": "#"
+                        },
+                        "align": "left",
+                        "background_color": "transparent",
+                        "button_text_color": "#1B1512",
+                        "border_border": "solid",
+                        "border_width": {
+                          "unit": "px",
+                          "size": 1
+                        },
+                        "border_color": "#1B1512",
+                        "border_radius": {
+                          "unit": "px",
+                          "size": 0
+                        },
+                        "typography_typography": "custom",
+                        "typography_font_family": "Albert Sans",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 12
+                        },
+                        "typography_font_weight": "500",
+                        "typography_letter_spacing": {
+                          "unit": "px",
+                          "size": 1.2
+                        },
+                        "typography_text_transform": "uppercase"
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "0b73d92b",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "Peça produzida sob encomenda, com acompanhamento do estúdio até a entrega",
+                    "align": "left",
+                    "text_color": "#8A7A64",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Albert Sans",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 12
+                    },
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.7
+                    }
+                  },
+                  "elements": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5a580b31",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "flex_direction": "column",
+        "background_background": "classic",
+        "background_color": "#1B1512",
+        "padding": {
+          "unit": "px",
+          "top": "72",
+          "right": "48",
+          "bottom": "40",
+          "left": "48",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "da6a6d3e",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+            "flex_direction": "row",
+            "flex_wrap": "wrap",
+            "flex_gap": {
+              "unit": "px",
+              "size": 48,
+              "column": "",
+              "row": ""
+            },
+            "flex_align_items": "center",
+            "flex_justify_content": "space-between"
+          },
+          "elements": [
+            {
+              "id": "dc8d7d95",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 16,
+                  "column": "",
+                  "row": ""
+                }
+              },
+              "elements": [
+                {
+                  "id": "401262e1",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "settings": {
+                    "image": {
+                      "url": "./assets/logo.png"
+                    },
+                    "image_size": "medium",
+                    "width": {
+                      "unit": "px",
+                      "size": 120
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "d8845ba4",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "Philippe Fonseca Studio. Design autoral brasileiro",
+                    "align": "left",
+                    "text_color": "#E7DFD1",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Besley",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 16
+                    },
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.5
+                    }
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "80f8eedc",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 8,
+                  "column": "",
+                  "row": ""
+                }
+              },
+              "elements": [
+                {
+                  "id": "a8a44637",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Contato",
+                    "header_size": "div",
+                    "align": "left",
+                    "title_color": "#B08A6E",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Albert Sans",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 12
+                    },
+                    "typography_font_weight": "500",
+                    "typography_letter_spacing": {
+                      "unit": "px",
+                      "size": 1.5
+                    },
+                    "typography_text_transform": "uppercase"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "9bd147df",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "settings": {
+                    "text": "WhatsApp (21) 96966-6233",
+                    "link": {
+                      "url": "https://wa.me/5521969666233"
+                    },
+                    "align": "left",
+                    "background_color": "transparent",
+                    "button_text_color": "#E7DFD1",
+                    "border_border": "none",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Albert Sans",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 13
+                    },
+                    "typography_font_weight": "500",
+                    "typography_letter_spacing": {
+                      "unit": "px",
+                      "size": 1
+                    },
+                    "typography_text_transform": "uppercase"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "b63e0188",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "settings": {
+                    "text": "info@philipefonseca.com",
+                    "link": {
+                      "url": "mailto:info@philipefonseca.com"
+                    },
+                    "align": "left",
+                    "background_color": "transparent",
+                    "button_text_color": "#E7DFD1",
+                    "border_border": "none",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Albert Sans",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 13
+                    },
+                    "typography_font_weight": "500",
+                    "typography_letter_spacing": {
+                      "unit": "px",
+                      "size": 1
+                    },
+                    "typography_text_transform": "uppercase"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "e162296e",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "settings": {
+                    "text": "@philipefonseca_",
+                    "link": {
+                      "url": "https://instagram.com/philipefonseca_"
+                    },
+                    "align": "left",
+                    "background_color": "transparent",
+                    "button_text_color": "#E7DFD1",
+                    "border_border": "none",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Albert Sans",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 13
+                    },
+                    "typography_font_weight": "500",
+                    "typography_letter_spacing": {
+                      "unit": "px",
+                      "size": 1
+                    },
+                    "typography_text_transform": "uppercase"
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "1c93cc35",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 8,
+                  "column": "",
+                  "row": ""
+                }
+              },
+              "elements": [
+                {
+                  "id": "159d171b",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Estúdio",
+                    "header_size": "div",
+                    "align": "left",
+                    "title_color": "#B08A6E",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Albert Sans",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 12
+                    },
+                    "typography_font_weight": "500",
+                    "typography_letter_spacing": {
+                      "unit": "px",
+                      "size": 1.5
+                    },
+                    "typography_text_transform": "uppercase"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "7cd3c1af",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "settings": {
+                    "text": "Sobre o estúdio",
+                    "link": {
+                      "url": "Sobre.html"
+                    },
+                    "align": "left",
+                    "background_color": "transparent",
+                    "button_text_color": "#E7DFD1",
+                    "border_border": "none",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Albert Sans",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 13
+                    },
+                    "typography_font_weight": "500",
+                    "typography_letter_spacing": {
+                      "unit": "px",
+                      "size": 1
+                    },
+                    "typography_text_transform": "uppercase"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "aadbeb87",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "settings": {
+                    "text": "Processo criativo",
+                    "link": {
+                      "url": "Processo.html"
+                    },
+                    "align": "left",
+                    "background_color": "transparent",
+                    "button_text_color": "#E7DFD1",
+                    "border_border": "none",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Albert Sans",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 13
+                    },
+                    "typography_font_weight": "500",
+                    "typography_letter_spacing": {
+                      "unit": "px",
+                      "size": 1
+                    },
+                    "typography_text_transform": "uppercase"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "35c1320d",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "settings": {
+                    "text": "Arquitetos e especificadores",
+                    "link": {
+                      "url": "Arquitetos.html"
+                    },
+                    "align": "left",
+                    "background_color": "transparent",
+                    "button_text_color": "#E7DFD1",
+                    "border_border": "none",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Albert Sans",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 13
+                    },
+                    "typography_font_weight": "500",
+                    "typography_letter_spacing": {
+                      "unit": "px",
+                      "size": 1
+                    },
+                    "typography_text_transform": "uppercase"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "e210fbaa",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "settings": {
+                    "text": "Perguntas frequentes",
+                    "link": {
+                      "url": "FAQ.html"
+                    },
+                    "align": "left",
+                    "background_color": "transparent",
+                    "button_text_color": "#E7DFD1",
+                    "border_border": "none",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Albert Sans",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 13
+                    },
+                    "typography_font_weight": "500",
+                    "typography_letter_spacing": {
+                      "unit": "px",
+                      "size": 1
+                    },
+                    "typography_text_transform": "uppercase"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "e312de2a",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "settings": {
+                    "text": "Política de compra",
+                    "link": {
+                      "url": "PoliticaDeCompra.html"
+                    },
+                    "align": "left",
+                    "background_color": "transparent",
+                    "button_text_color": "#E7DFD1",
+                    "border_border": "none",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Albert Sans",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 13
+                    },
+                    "typography_font_weight": "500",
+                    "typography_letter_spacing": {
+                      "unit": "px",
+                      "size": 1
+                    },
+                    "typography_text_transform": "uppercase"
+                  },
+                  "elements": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ed0e3a1a",
+          "elType": "widget",
+          "widgetType": "divider",
+          "settings": {
+            "color": "#3A322C"
+          },
+          "elements": []
+        },
+        {
+          "id": "a0017111",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "settings": {
+            "editor": "Peças produzidas sob encomenda. Prazos de produção e envio informados no ato da compra ou consulta",
+            "align": "left",
+            "text_color": "#9A8C7A",
+            "typography_typography": "custom",
+            "typography_font_family": "Albert Sans",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 12
+            },
+            "typography_line_height": {
+              "unit": "em",
+              "size": 1.6
+            }
+          },
+          "elements": []
+        }
+      ]
+    }
+  ],
+  "page_settings": [],
+  "version": "0.4",
+  "title": "Cadeira Pente",
+  "type": "page"
+}

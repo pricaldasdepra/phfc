@@ -1,0 +1,283 @@
+Crie o layout visual completo de um site institucional e de e-commerce para uma marca de mobiliário e objetos de design autoral brasileiro, chamada Philippe Fonseca Studio. O site deve funcionar como uma galeria digital de design contemporâneo, apresentando peças exclusivas produzidas artesanalmente, com forte inspiração na cultura afro-brasileira e na ancestralidade.
+
+USE A LOGO ANEXADA EM ANEXO NESTA CONVERSA no cabeçalho de todas as páginas e no rodapé. Não crie uma logo nova nem um logotipo textual alternativo.
+
+---
+
+## 1. TIPO DE SITE
+
+Site institucional com loja online (e-commerce), estilo galeria de design autoral. Não é um e-commerce tradicional de mobiliário popular. Deve funcionar como um portfólio de peças de arte funcional, com cada produto tratado como uma obra individual.
+
+## 2. OBJETIVO PRINCIPAL DA PÁGINA
+
+Apresentar o portfólio completo da marca com forte apelo visual, permitir a compra das peças pela loja online e fortalecer o posicionamento do estúdio como referência em design autoral brasileiro, tanto para clientes finais quanto para arquitetos e designers de interiores.
+
+## 3. ESTILO VISUAL DESEJADO
+
+Minimalista, escultural, contemporâneo, elegante, editorial e premium. Referência direta ao universo de galerias de arte e ao design internacional de alto padrão. Fotografias em tela cheia, pouco texto por seção, muito espaço em branco, navegação elegante e enxuta. Nada de elementos decorativos excessivos, ícones genéricos de estoque ou visual "corporativo". A sensação deve ser a de caminhar por uma galeria, onde cada peça tem espaço para respirar.
+
+Tipografia sugerida:
+Títulos: Besley (serifada, editorial)
+Textos: Albert Sans (sans-serif contemporânea)
+
+## 4. PALETA DE CORES
+
+Cores principais: preto, bege, terracota, marrom
+Cores de apoio: branco, cinza claro
+Evitar cores saturadas, néon ou vibrantes. A paleta deve remeter a materiais naturais como madeira, couro e terracota, reforçando a identidade artesanal e brasileira da marca.
+
+## 5. TOM DA MARCA
+
+Elegante, contido e autoral. A comunicação visual deve funcionar como legenda de galeria, nunca como anúncio. A marca fala pouco e deixa a peça ser protagonista. Sofisticação silenciosa, autenticidade brasileira, atemporalidade. Evitar qualquer estética que pareça genérica, industrial ou de fast furniture.
+
+---
+
+## 6. COPY COMPLETA DO SITE (usar fielmente este conteúdo, sem alterar a essência)
+
+### HOME
+
+Eyebrow: Philippe Fonseca Studio
+Título: Design autoral brasileiro, em forma de mobiliário
+Subtítulo: Peças escultóricas que unem arte, ofício e identidade cultural para transformar ambientes em experiências
+Texto de apoio: Há sete anos, o Philippe Fonseca Studio desenvolve mobiliário e objetos autorais que carregam história em cada detalhe. Cada peça nasce de um processo criativo que valoriza a produção artesanal brasileira e busca traduzir emoção em forma.
+Botão: Ver coleções
+
+Bloco Peças-ícone
+Eyebrow: Assinaturas do estúdio
+Título: Três peças que traduzem quem somos
+Cards: Poltrona Gorila (presença escultórica e conforto em uma só peça), Banco Fío (linhas que equilibram simplicidade e caráter), Cadeira Black (estrutura marcante para ambientes de personalidade)
+Botão: Conhecer as coleções
+
+Bloco Sobre o estúdio (resumo)
+Eyebrow: O estúdio
+Título: Arte e design com raiz brasileira
+Texto: Cada peça do Philippe Fonseca Studio é pensada para durar, tanto na forma quanto no significado. Um trabalho que une identidade cultural, materiais selecionados e acabamento artesanal de alto padrão.
+Botão: Conhecer nossa história
+
+Bloco Arquitetos e Especificadores
+Eyebrow: Atendimento especializado
+Título: Um estúdio parceiro de arquitetos e designers
+Texto: Oferecemos atendimento dedicado para especificação de peças em projetos residenciais, comerciais e hoteleiros.
+Botão: Falar com o estúdio
+
+### SOBRE O ESTÚDIO
+
+Eyebrow: Nossa história
+Título: Sete anos transformando espaços em experiências
+Subtítulo: Um estúdio nascido da vontade de unir arte, design e a identidade cultural brasileira em peças autorais
+Texto de apoio: O Philippe Fonseca Studio surgiu com a proposta de desenvolver mobiliários e objetos que fossem além da função. Ao longo dos anos, consolidamos uma linguagem própria, marcada por formas escultóricas, materiais cuidadosamente selecionados e um processo criativo que valoriza a cultura brasileira sem abrir mão da contemporaneidade. Hoje, atendemos clientes em todo o Brasil e seguimos em expansão para novos mercados, levando o design autoral brasileiro para além das fronteiras do país.
+
+Texto institucional complementar (usar nesta seção ou na de Processo Criativo): Além de entender o design como forma de expressão intuitiva e como ferramenta de transformação de ideais em objetos que compartilham afetividade e valores, Philipe Fonseca traz consigo o desenvolvimento de produtos mobiliários e decoração munidos de suas heranças afro-brasileiras, identidade carioca e ancestralidade.
+
+Bloco Diferenciais
+Título: O que nos diferencia
+Cards: Design autoral exclusivo, desenvolvido por Philipe Fonseca. Produção com acabamento artesanal e alto padrão de qualidade. Peças que unem funcionalidade e expressão artística. Coleções limitadas e atemporais. Atendimento personalizado para arquitetos, designers e clientes finais.
+Botão: Conhecer o processo criativo
+
+### COLEÇÕES
+
+Eyebrow: Portfólio
+Título: Coleções que contam histórias
+Subtítulo: Mobiliário e objetos autorais, pensados para ambientes que valorizam identidade e originalidade
+Texto de apoio: Explore as duas frentes do estúdio, o mobiliário, que reúne as peças mais reconhecidas da marca, e os objetos, que complementam ambientes com o mesmo cuidado escultórico.
+Cards: Mobiliário (poltronas, puffs, bancos, cadeiras e mesas autorais), Objetos (peças decorativas que finalizam a composição do ambiente)
+Botão: Ver coleção completa
+
+### MOBILIÁRIO (página de listagem)
+
+Eyebrow: Coleções
+Título: Mobiliário autoral
+Subtítulo: Peças escultóricas desenvolvidas para se tornarem o centro de qualquer ambiente
+Grid de produtos: Poltrona Gorila, Puff Gorila, Banco Fío, Puff Besouro, Cadeira Black, Cadeira Pente, Mesas Carga
+Botão em cada card: Ver peça
+
+### OBJETOS (página de listagem)
+
+Eyebrow: Coleções
+Título: Objetos autorais
+Subtítulo: Peças que finalizam ambientes com identidade e delicadeza escultórica
+Grid de produtos: Centro de Mesa Zenir, As Baianas
+Botão em cada card: Ver peça
+
+### PÁGINAS INDIVIDUAIS DE PRODUTO
+
+Estrutura fixa para cada peça: eyebrow com categoria, título com nome da peça, subtítulo curto, texto conceitual, ficha técnica com materiais e dimensões, botão principal "Comprar agora", botão secundário "Solicitar mais informações", microcopy de confiança "Peça produzida sob encomenda, com acompanhamento do estúdio até a entrega".
+
+Poltrona Gorila
+Subtítulo: Força e imponência em forma de design autoral
+Texto: A Poltrona Gorila nasce do encontro entre o modernismo brasileiro e as referências de força atribuídas ao gorila, símbolo de imponência na cultura africana. Essa fusão entre identidade brasileira e ancestralidade africana se expressa na forma e na escolha dos materiais, remetendo a uma estrutura robusta e a uma presença que não passa despercebida.
+Materiais: pés em madeira maciça de jequitibá rosa, torneados à mão, com acabamento ebanizado, estrutura em tubos metálicos com pintura eletrostática, assento e encosto em couro natural
+Dimensões: 70 cm largura, 80 cm comprimento, 80 cm altura, peso 15 kg
+
+Puff Gorila
+Subtítulo: O par perfeito da Poltrona Gorila, em uma versão compacta e versátil
+Texto: O Puff Gorila transita entre ser peça de apoio e peça individual. Seu tamanho compacto facilita a adaptação a diferentes ambientes, ao mesmo tempo em que forma uma combinação natural com a Poltrona Gorila, oferecendo conforto e mantendo as mesmas referências de origem da coleção.
+Materiais: pés em madeira maciça de jequitibá rosa, torneados à mão, com acabamento ebanizado, estrutura em tubos metálicos com pintura eletrostática, assento em couro natural
+Dimensões: 70 cm largura, 48 cm comprimento, 45 cm altura, peso 8 kg
+
+Banco Fío
+Subtítulo: Simplicidade e caráter em linhas bem definidas
+Texto: O Banco Fío compartilha a essência da Poltrona Gorila, mas se expressa em outro resultado. A proximidade aparece na estética contemporânea e na escolha dos materiais, unindo a madeira maciça torneada a uma estrutura cilíndrica em tubos metálicos, com robustez e leveza na mesma peça.
+Materiais: pés e tampo em madeira maciça de jequitibá rosa, torneados à mão, com acabamento ebanizado, estrutura em tubos metálicos com pintura eletrostática, disponível também em roxinho, sucupira e jequitibá rosa com acabamento natural
+Dimensões: 42 cm largura, 42 cm comprimento, 40 cm altura, peso 4 kg
+
+Puff Besouro
+Subtítulo: Uma homenagem à capoeira e à identidade pós-abolição
+Texto: O Puff Besouro faz referência a Manoel Henrique Pereira, capoeirista que usou a arte como ferramenta de identidade e resistência após a abolição da escravatura, e que escolheu se identificar como Besouro, em alusão ao inseto que desafia a aerodinâmica ao planar no ar. O design da peça carrega essa mesma leveza estrutural, atribuindo versatilidade e pertencimento a qualquer ambiente.
+Materiais: estrutura em tubos metálicos com pintura eletrostática, assento em couro natural
+Dimensões: 75 cm largura, 45 cm comprimento, 65 cm altura, peso 3,5 kg
+
+Cadeira Black
+Subtítulo: Inspirada no black power, símbolo do ativismo negro
+Texto: A Cadeira Black é inspirada no icônico corte black power, marco histórico de resistência e orgulho do povo negro. Um conceito atemporal, que rompeu padrões estéticos eurocêntricos e promoveu o reencontro com raízes africanas. A escolha dos materiais e a forma da peça fazem menção direta a esse instrumento de cultura e resistência, buscando, como um penteado, transcender estética e funcionalidade.
+Materiais: estrutura em tubos metálicos com pintura eletrostática, revestida com corda naval, assento em tecido
+Dimensões: 48 cm largura, 48 cm comprimento, 85 cm altura, peso 6,3 kg
+
+Cadeira Pente
+Subtítulo: A força dos cabelos crespos como inspiração de design
+Texto: A Cadeira Pente nasce da fusão entre design e funcionalidade, inspirada no icônico pente garfo, ferramenta usada para dar volume e formato ao black power. A peça traduz em forma e material a riqueza da estética afro-brasileira, reforçando o compromisso do estúdio com a valorização da cultura e da autenticidade em cada detalhe.
+Materiais: madeira maciça de jequitibá rosa, com acabamento natural e travamento em latão
+Dimensões: 60 cm largura, 90 cm comprimento, 90 cm altura, peso 10 kg
+
+Mesas Carga
+Subtítulo: Uma homenagem a quem carregou e sustentou
+Texto: As Mesas Carga existem em dupla porque nunca andavam sós. O nome remete àqueles que, por tempos longos demais, tiveram a função de carregar e transportar o necessário. A carga sustentada pesava o corpo e também a alma, e a música buscava suavizar dores visíveis e ocultas. Nas Mesas Carga, essa memória se traduz em estrutura delicada e força de resistência. A beleza está na simplicidade, e a peça existe como forma de prestar essa homenagem.
+Materiais: estrutura em madeira maciça de sucupira, com acabamento natural, tampo em vidro e detalhes em latão
+Dimensões: a confirmar com o estúdio
+
+Centro de Mesa Zenir
+Subtítulo: Uma homenagem à firmeza e à dignidade de Zenir
+Texto: O Centro de Mesa Zenir é inspirado em uma mulher negra, lavadeira, que equilibrava sobre a cabeça e os ombros roupas e panos que não eram seus, mas que precisavam ser lavados, engomados e devolvidos aos seus donos. Com a dignidade que garantiu seu próprio sustento e o de seus filhos, Zenir deu nome a essa peça, que une robustez e leveza como forma de homenagem e memória ancestral, um traço fiel do estúdio. Disponível em três tamanhos, para diferentes composições de ambiente.
+Dimensões: Pequeno 20x20x12 cm, peso 940 g. Médio 26x26x14 cm, peso 1,7 kg. Grande 30x30x18 cm, peso 2,8 kg
+
+As Baianas
+Subtítulo: Objetos que carregam axé para dentro de casa
+Texto: A coleção As Baianas reúne objetos colecionáveis que levam axé, palavra de origem iorubá que significa força, poder e energia vital, para dentro de cada casa. Cada peça carrega uma cor, uma ferramenta e uma vibração próprias, tornando-se símbolo de proteção e conexão espiritual. Inspiradas na ancestralidade e na potência dos orixás, as peças unem arte, memória e propósito, e vão além da decoração como expressões de movimento, caminho e força.
+Materiais: madeira maciça, com acabamento em óleo em diversas cores, e ferramentas em prata
+Dimensões: 10 cm largura, 10 cm comprimento, 15 cm altura, peso 300 g
+
+### LOJA ONLINE
+
+Eyebrow: Loja
+Título: Adquira peças autorais do Philippe Fonseca Studio
+Subtítulo: Compre diretamente pelo site e receba acompanhamento em todas as etapas, da produção até a entrega
+Texto de apoio: Cada peça é produzida seguindo o padrão artesanal da marca. Após a compra, você recebe acompanhamento do estúdio até o produto chegar até você, em qualquer região do Brasil.
+Botão: Ver todas as peças
+Microcopy de confiança: Envio para todo o Brasil. Acompanhamento personalizado durante todo o processo
+
+### PROCESSO CRIATIVO
+
+Eyebrow: Como criamos
+Título: Do conceito à peça final
+Subtítulo: Um processo que respeita o tempo do ofício e a exigência da autoria
+Texto de apoio: Cada peça do estúdio nasce de um processo que une estudo de forma, seleção criteriosa de materiais e produção artesanal cuidadosa. É esse cuidado que garante peças únicas, duráveis e com identidade própria.
+Etapas: Concepção (estudo de forma, função e significado da peça), Seleção de materiais (escolha cuidadosa de matérias-primas), Produção artesanal (execução com acabamento de alto padrão), Acompanhamento (suporte do estúdio até a entrega final)
+Botão: Ver coleções
+
+### GALERIA DE AMBIENTES
+
+Eyebrow: Inspiração
+Título: Peças que ganham vida em cada ambiente
+Subtítulo: Veja como o mobiliário e os objetos do estúdio se integram a diferentes projetos
+Texto de apoio: Cada ambiente conta uma história diferente. Explore composições reais e descubra como as peças autorais do Philippe Fonseca Studio transformam espaços residenciais, comerciais e hoteleiros.
+Botão em cada imagem: Ver peça usada neste ambiente
+
+### IMPRENSA E PUBLICAÇÕES
+
+Eyebrow: Reconhecimento
+Título: O que dizem sobre o estúdio
+Subtítulo: Publicações e menções que acompanham a trajetória da marca
+Texto de apoio: Ao longo dos anos, o trabalho do Philippe Fonseca Studio tem sido reconhecido por veículos e instituições que valorizam o design autoral brasileiro.
+Botão: Ler matéria completa
+
+### ARQUITETOS E ESPECIFICADORES
+
+Eyebrow: Atendimento profissional
+Título: Um estúdio parceiro dos seus projetos
+Subtítulo: Atendimento dedicado para arquitetos e designers de interiores que buscam peças autorais para especificação
+Texto de apoio: Sabemos que cada projeto tem exigências próprias de prazo, escala e especificação técnica. Por isso, oferecemos atendimento personalizado para profissionais que desejam incluir peças do estúdio em seus trabalhos, com suporte completo em ficha técnica e prazos de produção.
+Bloco Benefícios: Atendimento dedicado e consultivo, ficha técnica completa para especificação, suporte em prazos de produção e entrega, possibilidade de indicação de peças conforme o conceito do projeto
+Botão: Solicitar atendimento
+
+### CONTATO
+
+Eyebrow: Fale com o estúdio
+Título: Vamos conversar sobre o seu projeto
+Subtítulo: Estamos à disposição para apresentar as coleções, esclarecer dúvidas ou iniciar um atendimento personalizado
+Texto de apoio: Preencha o formulário abaixo ou entre em contato diretamente pelos nossos canais. Retornamos o mais breve possível.
+Campos do formulário: Nome, E-mail, Telefone, Mensagem
+Botão: Enviar mensagem
+Contatos: WhatsApp (21) 96966-6233, e-mail info@philipefonseca.com, Instagram @philipefonseca_
+
+### FAQ
+
+Eyebrow: Dúvidas frequentes
+Título: Perguntas frequentes
+Subtítulo: Reunimos as principais dúvidas sobre nossas peças, produção e processo de compra
+Perguntas: Como é feito o processo de produção das peças. Qual o prazo médio de produção e entrega. É possível personalizar materiais ou acabamentos. Como funciona o envio para outras regiões do Brasil. É possível comprar peças para projetos internacionais. Como posso acompanhar o andamento da minha compra.
+Botão final: Falar com o estúdio
+
+### POLÍTICA DE COMPRA
+
+Eyebrow: Informações comerciais
+Título: Política de compra
+Texto de apoio: Esta seção reúne as condições comerciais do Philippe Fonseca Studio, incluindo prazos de produção, formas de envio, trocas e garantias. Por se tratar de peças produzidas sob encomenda, recomendamos a leitura atenta antes da finalização da compra.
+Botão: Falar com o estúdio em caso de dúvidas
+
+### RODAPÉ (todas as páginas)
+
+Texto: Philippe Fonseca Studio. Design autoral brasileiro
+Contatos: WhatsApp (21) 96966-6233, e-mail info@philipefonseca.com, Instagram @philipefonseca_
+Aviso: Peças produzidas sob encomenda. Prazos de produção e envio informados no ato da compra ou consulta
+
+---
+
+## 7. ORIENTAÇÃO VISUAL POR SEÇÃO
+
+Home: primeira dobra em imagem ou vídeo de fundo em tela cheia, com título sobreposto em tipografia serifada grande, sem elementos de navegação competindo com a peça em destaque. Logo fixa no topo, discreta. Seção de peças-ícone em grid de três colunas com fotos grandes. Seção institucional com foto do atelier ou do fundador ao lado do texto.
+
+Sobre o Estúdio: layout editorial, com texto em coluna única ou dividido em duas colunas ao lado de imagens do processo. Bloco de diferenciais em cards simples, sem ícones genéricos, priorizando tipografia.
+
+Coleções: dois blocos grandes lado a lado ou empilhados no mobile, cada um com foto de destaque cobrindo a maior parte do espaço e o nome da categoria sobreposto.
+
+Mobiliário e Objetos: grid de produtos com fotos em proporção quadrada ou vertical, espaçamento generoso entre os cards, nome da peça abaixo da imagem, sem excesso de informação na listagem.
+
+Página de produto: galeria de imagens em destaque ocupando a maior parte da tela, com possibilidade de várias fotos em carrossel ou scroll vertical. Texto conceitual ao lado ou abaixo da galeria, ficha técnica em formato de tabela simples e discreta, botões de compra fixos ou de fácil acesso durante a rolagem.
+
+Loja Online: grid de produtos com filtros simples e não intrusivos, mantendo a mesma estética de galeria da listagem de coleções.
+
+Processo Criativo: layout narrativo em scroll vertical, com uma etapa por bloco, alternando texto e imagem.
+
+Galeria de Ambientes: grid de fotos em tela cheia ou quase cheia, no estilo editorial de revista de arquitetura, com pouco texto sobreposto.
+
+Imprensa e Publicações: lista ou grid simples com nome do veículo, data e link, sem necessidade de imagens grandes nesta seção.
+
+Arquitetos e Especificadores: seção com tom mais direto e comercial, ainda mantendo a estética da marca, com formulário de contato específico.
+
+Contato: formulário limpo ao lado das informações de contato, com mapa ou imagem do atelier como pano de fundo opcional.
+
+FAQ: lista em formato acordeão, com espaçamento generoso entre perguntas.
+
+Política de Compra: página apenas textual, com boa hierarquia tipográfica e leitura confortável.
+
+Rodapé: fundo escuro ou em tom terracota profundo, com logo, contatos e aviso legal, sempre discreto.
+
+## 8. ESTILO DE BOTÕES, CARDS, ÍCONES, IMAGENS E ESPAÇAMENTOS
+
+Botões: retangulares ou levemente arredondados, sem gradientes, preenchimento sólido em preto ou terracota para ações principais, contorno fino para ações secundárias. Tipografia em caixa alta ou versalete, com leve espaçamento entre letras, transmitindo sofisticação.
+
+Cards: minimalistas, sem sombras pesadas, sem bordas coloridas, apenas a imagem do produto e o nome abaixo, com espaçamento generoso entre eles.
+
+Ícones: usar o mínimo possível. Quando necessário, ícones em traço fino (line icons), nunca ilustrações coloridas ou emojis.
+
+Imagens: sempre em alta resolução, ocupando grandes áreas da tela, com tratamento de cor que reforce tons terrosos, sem filtros exagerados. Fotografias de produto devem ter fundo neutro e iluminação que valorize a textura dos materiais.
+
+Espaçamentos: generosos em todas as seções, priorizando respiro visual acima da densidade de informação. Margens amplas nas laterais, especialmente no desktop.
+
+## 9. REGRAS DE RESPONSIVIDADE
+
+O site deve ser 100% responsivo, com adaptação completa para desktop, tablet e celular. No mobile, os grids de produtos devem se reorganizar em uma ou duas colunas, mantendo o espaçamento generoso entre os elementos. Blocos com texto ao lado de imagem devem empilhar verticalmente, com a imagem sempre em primeiro lugar. O menu de navegação deve se transformar em menu hambúrguer discreto, condizente com a estética minimalista. Botões e áreas clicáveis devem ter tamanho adequado para toque no mobile, sem perder a leveza visual do design. O rodapé deve permanecer legível e organizado, com os contatos visíveis mesmo em telas pequenas.
+
+---
+
+IMPORTANTE: siga fielmente a copy fornecida acima, sem alterar frases, nomes de peças ou conceitos. Não crie seções adicionais além das listadas. Não use elementos visuais genéricos de e-commerce comum, mantenha sempre a linguagem de galeria de design autoral. Use a logo anexada no cabeçalho e no rodapé de todas as páginas.

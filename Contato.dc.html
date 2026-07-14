@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Besley:ital,wght@0,400;0,500;0,600;1,400&family=Albert+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    body { margin: 0; background: #FBF8F2; }
+    input, textarea { font-family: 'Albert Sans', sans-serif; }
+  </style>
+</helmet>
+<dc-import name="Header" active="contato" hint-size="100%,80px"></dc-import>
+
+<main style="font-family:'Albert Sans',sans-serif;background:#FBF8F2;">
+
+  <section style="max-width:1280px;margin:0 auto;padding:96px 48px 120px;display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:start;">
+    <div>
+      <div style="font-size:12px;letter-spacing:0.14em;text-transform:uppercase;color:#B85C38;margin-bottom:18px;">Fale com o estúdio</div>
+      <h1 style="font-family:'Besley',serif;font-weight:500;font-size:40px;line-height:1.15;color:#1B1512;margin:0 0 18px;">Vamos conversar sobre o seu projeto</h1>
+      <p style="font-family:'Besley',serif;font-style:italic;font-size:17px;color:#5A4534;margin:0 0 22px;">Estamos à disposição para apresentar as coleções, esclarecer dúvidas ou iniciar um atendimento personalizado</p>
+      <p style="font-size:15px;line-height:1.75;color:#3A322C;margin:0 0 40px;">Preencha o formulário abaixo ou entre em contato diretamente pelos nossos canais. Retornamos o mais breve possível.</p>
+
+      <div style="display:flex;flex-direction:column;gap:12px;font-size:15px;color:#1B1512;">
+        <a href="https://wa.me/5521969666233" style="color:#1B1512;text-decoration:none;border-bottom:1px solid #DDD6C9;padding-bottom:10px;">WhatsApp (21) 96966-6233</a>
+        <a href="mailto:info@philipefonseca.com" style="color:#1B1512;text-decoration:none;border-bottom:1px solid #DDD6C9;padding-bottom:10px;">info@philipefonseca.com</a>
+        <a href="https://instagram.com/philipefonseca_" style="color:#1B1512;text-decoration:none;">@philipefonseca_</a>
+      </div>
+    </div>
+
+    <form style="display:flex;flex-direction:column;gap:22px;" onSubmit="{{ handleSubmit }}">
+      <label style="display:flex;flex-direction:column;gap:8px;">
+        <span style="font-size:11px;letter-spacing:0.1em;text-transform:uppercase;color:#8A7A64;">Nome</span>
+        <input type="text" style="border:none;border-bottom:1px solid #C7BDA9;background:none;padding:10px 0;font-size:15px;color:#1B1512;outline:none;" />
+      </label>
+      <label style="display:flex;flex-direction:column;gap:8px;">
+        <span style="font-size:11px;letter-spacing:0.1em;text-transform:uppercase;color:#8A7A64;">E-mail</span>
+        <input type="email" style="border:none;border-bottom:1px solid #C7BDA9;background:none;padding:10px 0;font-size:15px;color:#1B1512;outline:none;" />
+      </label>
+      <label style="display:flex;flex-direction:column;gap:8px;">
+        <span style="font-size:11px;letter-spacing:0.1em;text-transform:uppercase;color:#8A7A64;">Telefone</span>
+        <input type="tel" style="border:none;border-bottom:1px solid #C7BDA9;background:none;padding:10px 0;font-size:15px;color:#1B1512;outline:none;" />
+      </label>
+      <label style="display:flex;flex-direction:column;gap:8px;">
+        <span style="font-size:11px;letter-spacing:0.1em;text-transform:uppercase;color:#8A7A64;">Mensagem</span>
+        <textarea rows="4" style="border:none;border-bottom:1px solid #C7BDA9;background:none;padding:10px 0;font-size:15px;color:#1B1512;outline:none;resize:vertical;font-family:inherit;"></textarea>
+      </label>
+      <button type="submit" style="align-self:flex-start;background:#1B1512;color:#F4EEE3;border:none;padding:16px 34px;font-size:12px;letter-spacing:0.12em;text-transform:uppercase;cursor:pointer;margin-top:8px;">Enviar mensagem</button>
+      <sc-if value="{{ submitted }}" hint-placeholder-val="{{ false }}">
+        <p style="font-size:13px;color:#B85C38;margin:0;">Mensagem enviada. Retornaremos em breve.</p>
+      </sc-if>
+    </form>
+  </section>
+
+</main>
+<dc-import name="Footer" hint-size="100%,320px"></dc-import>
+
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  state = { submitted: false };
+  handleSubmit = (e) => {
+    e.preventDefault();
+    this.setState({ submitted: true });
+  };
+  renderVals() {
+    return { submitted: this.state.submitted, handleSubmit: this.handleSubmit };
+  }
+}
+</script>
+</body>
+</html>

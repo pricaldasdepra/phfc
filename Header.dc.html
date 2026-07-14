@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Besley:ital,wght@0,400;0,500;0,600;1,400&family=Albert+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+</helmet>
+<div style="position:sticky;top:0;z-index:100;background:#F4EEE3;border-bottom:1px solid #DDD6C9;padding:22px 48px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px;font-family:'Albert Sans',sans-serif;">
+  <a href="Home.dc.html" style="display:flex;align-items:center;">
+    <img src="./assets/logo.png" alt="Philippe Fonseca Studio" style="height:34px;width:auto;display:block;" />
+  </a>
+  <sc-if value="{{ isMobile }}" hint-placeholder-val="{{ false }}">
+    <button onClick="{{ toggleMenu }}" aria-label="Menu" style="background:none;border:none;padding:8px;cursor:pointer;display:flex;flex-direction:column;gap:5px;">
+      <span style="display:block;width:26px;height:1.5px;background:#1B1512;"></span>
+      <span style="display:block;width:26px;height:1.5px;background:#1B1512;"></span>
+    </button>
+  </sc-if>
+  <sc-if value="{{ !isMobile }}" hint-placeholder-val="{{ true }}">
+    <nav style="display:flex;align-items:center;gap:32px;flex-wrap:wrap;">
+      <a href="Home.dc.html" style="font-size:13px;letter-spacing:0.1em;text-transform:uppercase;color:#1B1512;text-decoration:none;font-weight:500;">Home</a>
+      <a href="Sobre.dc.html" style="font-size:13px;letter-spacing:0.1em;text-transform:uppercase;color:#1B1512;text-decoration:none;font-weight:500;">Sobre</a>
+      <a href="Colecoes.dc.html" style="font-size:13px;letter-spacing:0.1em;text-transform:uppercase;color:#1B1512;text-decoration:none;font-weight:500;">Produtos</a>
+      <a href="Loja.dc.html" style="font-size:13px;letter-spacing:0.1em;text-transform:uppercase;color:#1B1512;text-decoration:none;font-weight:500;">Loja</a>
+      <a href="Midias.dc.html" style="font-size:13px;letter-spacing:0.1em;text-transform:uppercase;color:#1B1512;text-decoration:none;font-weight:500;">Mídias</a>
+      <a href="Contato.dc.html" style="font-size:13px;letter-spacing:0.1em;text-transform:uppercase;color:#B85C38;text-decoration:none;font-weight:500;">Contato</a>
+    </nav>
+  </sc-if>
+</div>
+<sc-if value="{{ menuOpen }}" hint-placeholder-val="{{ false }}">
+  <div style="position:fixed;inset:0;background:#F4EEE3;z-index:99;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:32px;font-family:'Albert Sans',sans-serif;">
+    <button onClick="{{ toggleMenu }}" aria-label="Fechar" style="position:absolute;top:26px;right:44px;background:none;border:none;font-size:28px;color:#1B1512;cursor:pointer;line-height:1;">&times;</button>
+    <a href="Home.dc.html" style="font-size:20px;letter-spacing:0.08em;text-transform:uppercase;color:#1B1512;text-decoration:none;font-family:'Besley',serif;">Home</a>
+    <a href="Sobre.dc.html" style="font-size:20px;letter-spacing:0.08em;text-transform:uppercase;color:#1B1512;text-decoration:none;font-family:'Besley',serif;">Sobre</a>
+    <a href="Colecoes.dc.html" style="font-size:20px;letter-spacing:0.08em;text-transform:uppercase;color:#1B1512;text-decoration:none;font-family:'Besley',serif;">Produtos</a>
+    <a href="Loja.dc.html" style="font-size:20px;letter-spacing:0.08em;text-transform:uppercase;color:#1B1512;text-decoration:none;font-family:'Besley',serif;">Loja</a>
+    <a href="Midias.dc.html" style="font-size:20px;letter-spacing:0.08em;text-transform:uppercase;color:#1B1512;text-decoration:none;font-family:'Besley',serif;">Mídias</a>
+    <a href="Contato.dc.html" style="font-size:20px;letter-spacing:0.08em;text-transform:uppercase;color:#B85C38;text-decoration:none;font-family:'Besley',serif;">Contato</a>
+  </div>
+</sc-if>
+
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;$preview&quot;:{&quot;width&quot;:&quot;100%&quot;,&quot;height&quot;:80}}">class Component extends DCLogic {
+  state = { menuOpen: false, isMobile: (typeof window !== 'undefined' ? window.innerWidth < 860 : false) };
+
+  componentDidMount() {
+    this._onResize = () => this.setState({ isMobile: window.innerWidth < 860 });
+    window.addEventListener('resize', this._onResize);
+  }
+
+  componentWillUnmount() {
+    window.removeEventListener('resize', this._onResize);
+  }
+
+  toggleMenu = () => this.setState(s => ({ menuOpen: !s.menuOpen }));
+
+  renderVals() {
+    return {
+      isMobile: this.state.isMobile,
+      menuOpen: this.state.menuOpen,
+      toggleMenu: this.toggleMenu,
+    };
+  }
+}</script>
+</body>
+</html>

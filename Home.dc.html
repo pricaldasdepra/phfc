@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Besley:ital,wght@0,400;0,500;0,600;1,400&family=Albert+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    body { margin: 0; background: #FBF8F2; }
+  </style>
+</helmet>
+<dc-import name="Header" active="home" hint-size="100%,80px"></dc-import>
+
+<main style="font-family:'Albert Sans',sans-serif;background:#FBF8F2;">
+
+  <section style="position:relative;height:88vh;min-height:560px;background:repeating-linear-gradient(135deg,#E2D8C6,#E2D8C6 16px,#D8CBB4 16px,#D8CBB4 32px);display:flex;align-items:flex-end;">
+    <span style="position:absolute;top:24px;left:48px;font-family:monospace;font-size:12px;color:#8A7A64;">foto/vídeo em tela cheia — atelier</span>
+    <div style="padding:0 48px 72px;max-width:820px;">
+      <div style="font-size:12px;letter-spacing:0.16em;text-transform:uppercase;color:#3A322C;margin-bottom:22px;">Philippe Fonseca Studio</div>
+      <h1 style="font-family:'Besley',serif;font-weight:500;font-size:clamp(38px,5.5vw,68px);line-height:1.06;color:#1B1512;margin:0 0 22px;">Design autoral brasileiro, em forma de mobiliário</h1>
+      <p style="font-size:18px;line-height:1.5;color:#3A322C;max-width:560px;margin:0 0 32px;">Peças escultóricas que unem arte, ofício e identidade cultural para transformar ambientes em experiências</p>
+      <a href="Colecoes.dc.html" style="display:inline-block;background:#1B1512;color:#F4EEE3;text-decoration:none;padding:17px 34px;font-size:12px;letter-spacing:0.12em;text-transform:uppercase;">Ver coleções</a>
+    </div>
+  </section>
+
+  <section style="max-width:820px;margin:0 auto;padding:96px 48px;text-align:center;">
+    <p style="font-size:17px;line-height:1.75;color:#3A322C;margin:0;">Há sete anos, o Philippe Fonseca Studio desenvolve mobiliário e objetos autorais que carregam história em cada detalhe. Cada peça nasce de um processo criativo que valoriza a produção artesanal brasileira e busca traduzir emoção em forma.</p>
+  </section>
+
+  <section style="max-width:1280px;margin:0 auto;padding:0 48px 112px;">
+    <div style="text-align:center;margin-bottom:56px;">
+      <div style="font-size:12px;letter-spacing:0.14em;text-transform:uppercase;color:#B85C38;margin-bottom:16px;">Assinaturas do estúdio</div>
+      <h2 style="font-family:'Besley',serif;font-weight:500;font-size:36px;color:#1B1512;margin:0;">Três peças que traduzem quem somos</h2>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:40px;">
+      <dc-import name="ProductCard" image-label="foto do produto — Poltrona Gorila" product-name="Poltrona Gorila" href="PoltronaGorila.dc.html" hint-size="100%,340px"></dc-import>
+      <dc-import name="ProductCard" image-label="foto do produto — Banco Fío" product-name="Banco Fío" href="BancoFio.dc.html" hint-size="100%,340px"></dc-import>
+      <dc-import name="ProductCard" image-label="foto do produto — Cadeira Black" product-name="Cadeira Black" href="CadeiraBlack.dc.html" hint-size="100%,340px"></dc-import>
+    </div>
+    <div style="text-align:center;margin-top:48px;">
+      <a href="Colecoes.dc.html" style="display:inline-block;background:none;border:1px solid #1B1512;color:#1B1512;text-decoration:none;padding:16px 32px;font-size:12px;letter-spacing:0.12em;text-transform:uppercase;">Conhecer as coleções</a>
+    </div>
+  </section>
+
+  <section style="background:#EFE7D8;">
+    <div style="max-width:1280px;margin:0 auto;padding:112px 48px;display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;">
+      <div style="width:100%;aspect-ratio:4/3;background:repeating-linear-gradient(135deg,#DED4C2,#DED4C2 14px,#D2C6AE 14px,#D2C6AE 28px);display:flex;align-items:center;justify-content:center;">
+        <span style="font-family:monospace;font-size:12px;color:#8A7A64;">foto do ateliê / fundador</span>
+      </div>
+      <div>
+        <div style="font-size:12px;letter-spacing:0.14em;text-transform:uppercase;color:#B85C38;margin-bottom:16px;">O estúdio</div>
+        <h2 style="font-family:'Besley',serif;font-weight:500;font-size:34px;color:#1B1512;margin:0 0 20px;line-height:1.15;">Arte e design com raiz brasileira</h2>
+        <p style="font-size:15px;line-height:1.75;color:#3A322C;margin:0 0 28px;">Cada peça do Philippe Fonseca Studio é pensada para durar, tanto na forma quanto no significado. Um trabalho que une identidade cultural, materiais selecionados e acabamento artesanal de alto padrão.</p>
+        <a href="Sobre.dc.html" style="color:#1B1512;text-decoration:none;font-size:12px;letter-spacing:0.1em;text-transform:uppercase;border-bottom:1px solid #1B1512;padding-bottom:4px;">Conhecer nossa história</a>
+      </div>
+    </div>
+  </section>
+
+  <section style="max-width:1280px;margin:0 auto;padding:112px 48px;">
+    <div style="background:#1B1512;color:#F4EEE3;padding:80px 64px;text-align:center;">
+      <div style="font-size:12px;letter-spacing:0.14em;text-transform:uppercase;color:#C88E6C;margin-bottom:16px;">Atendimento especializado</div>
+      <h2 style="font-family:'Besley',serif;font-weight:500;font-size:32px;margin:0 0 18px;max-width:640px;margin-left:auto;margin-right:auto;">Um estúdio parceiro de arquitetos e designers</h2>
+      <p style="font-size:15px;line-height:1.7;color:#E7DFD1;max-width:540px;margin:0 auto 32px;">Oferecemos atendimento dedicado para especificação de peças em projetos residenciais, comerciais e hoteleiros.</p>
+      <a href="Arquitetos.dc.html" style="display:inline-block;background:#F4EEE3;color:#1B1512;text-decoration:none;padding:16px 32px;font-size:12px;letter-spacing:0.12em;text-transform:uppercase;">Falar com o estúdio</a>
+    </div>
+  </section>
+
+</main>
+<dc-import name="Footer" hint-size="100%,320px"></dc-import>
+
+</x-dc>
+</body>
+</html>
